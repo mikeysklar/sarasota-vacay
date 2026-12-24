@@ -35,3 +35,4 @@ img.art{object-fit:cover}
 .review b{display:block;font-size:.8rem;color:var(--gulf)}
 .banner{display:block;width:100%;height:clamp(180px,24vw,280px);object-fit:cover;object-position:85% 50%;border-radius:18px}
 .banner+.credit{padding-left:0;margin-bottom:1.5rem}
+.body .pick{align-self:flex-start;background:var(--sun);border-radius:99px;padding:.15rem .8rem;font-size:.82rem;font-weight:700;margin-bottom:.6rem}
