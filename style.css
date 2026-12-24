@@ -37,3 +37,5 @@ img.art{object-fit:cover}
 .banner+.credit{padding-left:0;margin-bottom:1.5rem}
 .body .pick{align-self:flex-start;background:var(--sun);border-radius:99px;padding:.15rem .8rem;font-size:.82rem;font-weight:700;margin-bottom:.6rem}
 .intro{margin:-.8rem 0 1.5rem;font-size:1.1rem}
+.body h4{margin:.2rem 0 .3rem;font-size:.95rem;color:var(--coral);filter:brightness(.8)}
+.dishes{margin:0 0 1rem;padding-left:1.1rem;font-size:.95rem}
