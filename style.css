@@ -28,3 +28,10 @@ footer{background:var(--ink);color:#fff;text-align:center;padding:2.5rem 1.25rem
 footer a{color:var(--sun)}
 @media(max-width:480px){nav{gap:1rem;font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+img.art{object-fit:cover}
+.credit{margin:0;padding:.35rem 1.4rem;font-size:.75rem;color:var(--muted)}
+.credit a{color:inherit}
+.review{border-left:4px solid var(--gulf);padding-left:.8rem;font-size:.95rem}
+.review b{display:block;font-size:.8rem;color:var(--gulf)}
+.banner{display:block;width:100%;height:clamp(180px,24vw,280px);object-fit:cover;object-position:85% 50%;border-radius:18px}
+.banner+.credit{padding-left:0;margin-bottom:1.5rem}
